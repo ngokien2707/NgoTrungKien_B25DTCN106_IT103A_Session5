@@ -1,0 +1,22 @@
+div {
+    background-color: #f4f4f9;
+}
+h2{
+    color: #1e90ff;
+    text-align: center;
+    margin-bottom: 2px;
+
+}
+p:nth-child(2){
+    text-align: center;
+    margin-top: 0px;
+}
+p:nth-child(3){
+    text-decoration: line-through;
+}
+p:nth-child(4){
+    font-weight: bold;
+}
+p:nth-child(6){
+    letter-spacing: 2px;
+}

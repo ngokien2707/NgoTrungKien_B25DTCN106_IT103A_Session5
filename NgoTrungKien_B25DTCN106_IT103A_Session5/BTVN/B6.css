@@ -1,0 +1,15 @@
+.title {
+    color: #1e90ff;
+    text-align: center;
+}
+img {
+    width: 200px;
+    display: block;
+    margin: 0 auto;
+}
+div:hover{
+    background-color: #e6f7ff;
+}
+p{
+    text-align: center;
+}

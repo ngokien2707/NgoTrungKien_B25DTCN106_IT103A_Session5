@@ -1,0 +1,30 @@
+body {
+    background-color: #dbf2f2;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+}
+.colorOfbg {
+    background-color: #2e76bd ;
+    color: white;
+    text-align: center;
+}
+.textColor {
+    color: #2e76bd;
+}
+ 
+#parColor {
+    color: rgb(57, 191, 191);
+}
+#list {
+    list-style-type: none;
+    
+}
+#list:hover{
+    color: rgba(25, 133, 155, 0.492);
+}
+#redText {
+    color: red;
+}
+#link:hover {
+    color: black;
+}
